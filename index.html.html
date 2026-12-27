@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORKVIA | Work from home jobs, training aur placement</title>
+<meta name="description" content="WORKVIA consultancy: free skill se job-ready tak. Training aur work from home placement.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17123f;--gold:#ffb020;--mint:#4fe0b0;--paper:#f5f5fb;--mute:#5d5a78}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 17px/1.65 'DM Sans',sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6.5vw,4.8rem);font-weight:800}
+h2{font-size:clamp(2rem,4.2vw,3rem);margin-bottom:14px}
+h3{font-size:1.3rem;margin-bottom:8px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.w{width:min(1120px,92%);margin:auto}
+section{padding:clamp(64px,9vw,110px) 0}
+nav{position:sticky;top:0;z-index:9;background:rgba(23,18,63,.92);backdrop-filter:blur(12px);color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:70px;gap:20px}
+.logo{font:800 1.5rem 'Bricolage Grotesque',sans-serif}
+.links{display:flex;gap:28px;align-items:center;font-size:.95rem}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;padding:14px 28px;border-radius:50px;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(255,176,32,.35)}
+.ghost{background:none;border:1.5px solid #ffffff55;color:#fff}
+.dark{background:var(--ink);color:#fff}
+.hero{background:radial-gradient(circle at 85% 10%,#4a35b5,transparent 55%),var(--ink)}
+.hero .w{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.hero p{font-size:1.15rem;color:#d6d3f0;margin:22px 0 30px;max-width:54ch}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.badge{display:inline-block;border:1.5px solid var(--mint);color:var(--mint);border-radius:50px;padding:7px 18px;font-weight:700;margin-bottom:22px}
+.path{list-style:none;position:relative;background:#fff;color:var(--ink);border-radius:28px;padding:32px;box-shadow:0 40px 80px #0006}
+.path li{display:flex;gap:16px;align-items:center;padding:16px 0;opacity:0;animation:in .7s forwards}
+.path li:nth-child(2){animation-delay:.5s}.path li:nth-child(3){animation-delay:1s}.path li:nth-child(4){animation-delay:1.5s}
+.path i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-style:normal;font-weight:700}
+.path li:last-child i{background:var(--mint)}
+.path small{display:block;color:var(--mute)}
+@keyframes in{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.gold{background:var(--gold);padding:44px 0;text-align:center}
+.gold strong{display:block;font:800 clamp(2.2rem,6vw,4.2rem)/1.05 'Bricolage Grotesque',sans-serif}
+.lead{color:var(--mute);max-width:60ch;margin-bottom:40px}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e3e1f2;border-radius:20px;padding:28px;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);border-color:var(--ink)}
+.card p{color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;counter-reset:s;margin-top:36px}
+.steps div{border-top:2px solid #ffffff33;padding-top:20px;counter-increment:s}
+.steps div::before{content:counter(s);font:800 3rem 'Bricolage Grotesque';color:var(--gold)}
+.steps p{color:#c9c6e6}
+details{background:#fff;border-radius:14px;padding:18px 24px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer}
+details p{margin-top:10px;color:var(--mute)}
+.form{background:#fff;border-radius:24px;overflow:hidden;max-width:700px;margin:30px auto 0;border:1px solid #e3e1f2}
+iframe{display:block;width:100%;height:961px;border:0}
+.center{text-align:center}.center .lead{margin-inline:auto}
+footer{padding:60px 0 110px}
+footer a{display:inline-block;margin-right:28px;font-weight:700;color:var(--gold)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:10;background:#25d366;color:#06301a;font-weight:700;padding:14px 22px;border-radius:50px;box-shadow:0 10px 26px #0004}
+.rv{transition:opacity .8s,transform .8s}
+.rv.off{opacity:0;transform:translateY(24px)}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.links a:not(.btn){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* premium layer */
+#bar{position:fixed;inset:0 0 auto;height:3px;z-index:20;background:linear-gradient(90deg,var(--gold),var(--mint));transform-origin:0 50%;transform:scaleX(0)}
+.hero{position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+.hero::before{background:#7b5cff;left:-180px;top:-120px}
+.hero::after{background:#1fbf8f;right:-160px;bottom:-200px;animation-delay:-7s}
+.hero .w{position:relative;z-index:1}
+.hero .w>div>*{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.hero h1{animation-delay:.12s}.hero p{animation-delay:.26s}.hero .cta{animation-delay:.4s}
+.path{border:1px solid #fff;background:linear-gradient(160deg,#fff,#efedff)}
+.path::before{content:"";position:absolute;left:52px;top:60px;bottom:60px;width:2px;background:linear-gradient(var(--gold),var(--mint));transform-origin:top;animation:draw 2s .4s ease both}
+.path i{position:relative}
+.path li:last-child i{animation:pulse 2.4s 2.2s infinite}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(90deg,transparent,#fff9,transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover::after{left:130%}
+.gold{background:linear-gradient(100deg,#ffa200,#ffd36b,#ffb020,#ffd36b);background-size:300% 100%;animation:shine 9s ease-in-out infinite alternate}
+.card{position:relative;box-shadow:0 18px 40px -28px #17123f66}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(260px circle at var(--x,50%) var(--y,0),#7b5cff24,transparent 70%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover::before{opacity:1}
+.roles .card,.steps>div{transition:opacity .7s,transform .5s cubic-bezier(.2,.8,.2,1),border-color .35s}
+.rv.off .card,.rv.off .steps>div{opacity:0;transform:translateY(30px)}
+.rv .card:nth-child(2),.steps>div:nth-child(2){transition-delay:.12s}
+.rv .card:nth-child(3),.steps>div:nth-child(3){transition-delay:.24s}
+.rv .card:nth-child(4){transition-delay:.36s}
+.form{box-shadow:0 40px 80px -40px #17123f80}
+details{border:1px solid #e3e1f2;transition:box-shadow .3s}
+details[open]{box-shadow:0 18px 40px -26px #17123f66}
+details[open] p{animation:up .45s ease both}
+nav{transition:box-shadow .3s}nav.s{box-shadow:0 12px 30px #0005}
+.wa{animation:up .8s 1.5s both}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes drift{to{transform:translate(120px,80px) scale(1.2)}}
+@keyframes draw{from{transform:scaleY(0)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #4fe0b099}100%{box-shadow:0 0 0 18px #4fe0b000}}
+@keyframes shine{to{background-position:100% 0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.path li{opacity:1}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav><div class="w"><a class="logo" href="#top">WORKVIA</a><div class="links"><a href="#jobs">Jobs</a><a href="#how">Process</a><a href="#faq">Sawaal</a><a class="btn" href="#apply">Apply karein</a></div></div></nav>
+
+<header class="dark hero" id="top"><section class="w">
+<div>
+<span class="badge">100% work guarantee</span>
+<h1>Ghar se kaam. Pehli job ki poori taiyari.</h1>
+<p>Kuch nahi aata? Koi baat nahi. WORKVIA pehle training deta hai, aapko job-ready banata hai, aur phir hamari partner companies mein placement karwata hai.</p>
+<div class="cta"><a class="btn" href="#apply">Abhi apply karein</a><a class="btn ghost" href="tel:+919589646342">Call karein</a></div>
+</div>
+<ol class="path">
+<li><i>1</i><div><b>Aap apply karte hain</b><small>Experience zaroori nahi</small></div></li>
+<li><i>2</i><div><b>Training milti hai</b><small>Basics se shuruaat</small></div></li>
+<li><i>3</i><div><b>Aap job-ready bante hain</b><small>Interview ki taiyari</small></div></li>
+<li><i>✓</i><div><b>Placement</b><small>Work from home job</small></div></li>
+</ol>
+</section></header>
+
+<div class="gold"><div class="w"><strong>100% work guarantee</strong>Kai partner companies ko trained logon ki zaroorat hai. Hum unke liye aapko taiyar karte hain.</div></div>
+
+<section class="w rv" id="jobs">
+<h2>Kaunsi jobs milti hain?</h2>
+<p class="lead">Students, side income chahne wale, ghar se kaam karna chahne wale, ya koi bhi: sab apply kar sakte hain.</p>
+<div class="roles">
+<div class="card"><h3>Customer executive</h3><p>Customers ke sawaalon aur problems mein madad karna.</p></div>
+<div class="card"><h3>Telecaller</h3><p>Phone par baat karke jaankari dena aur follow-up lena.</p></div>
+<div class="card"><h3>Management</h3><p>Team, kaam aur reports ko sambhalna.</p></div>
+<div class="card"><h3>Aur bhi roles</h3><p>Aapki skill aur pasand ke hisaab se kai tarah ke kaam.</p></div>
+</div>
+</section>
+
+<section class="dark" id="how"><div class="w rv">
+<h2>Zero se job tak, teen kadam</h2>
+<div class="steps">
+<div><h3>Training</h3><p>Communication, calling aur kaam ke tareeke shuru se sikhaye jaate hain.</p></div>
+<div><h3>Job-ready</h3><p>Practice aur interview ki taiyari se aapka confidence banta hai.</p></div>
+<div><h3>Placement</h3><p>Aapko partner company ki job se joda jaata hai.</p></div>
+</div></div></section>
+
+<!-- REVIEWS: asli reviews aane par neeche wale array mein jodein. Khali hone par section chhupa rahega. -->
+<section class="w" id="reviews" hidden><h2>Candidates kya kehte hain</h2><div class="roles" id="list"></div></section>
+
+<section class="w rv" id="faq">
+<h2>Aapke sawaal</h2><br>
+<details><summary>Mujhe kuch nahi aata, kya main apply kar sakta/sakti hoon?</summary><p>Haan. Pehle training di jaati hai, uske baad placement.</p></details>
+<details><summary>Kya students apply kar sakte hain?</summary><p>Haan, students aur side income dhoondhne wale bhi apply kar sakte hain.</p></details>
+<details><summary>Work guarantee kaise kaam karti hai?</summary><p>Hamari kai companies ke saath partnership hai. Apply karne se pehle guarantee ki shartein, training aur fees ki poori jaankari humse likhit mein lein.</p></details>
+</section>
+
+<section class="w center rv" id="apply">
+<h2>Apply karein</h2>
+<p class="lead">Form bharein aur apni work from home journey shuru karein.</p>
+<div class="form"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSctZ0jysyVRWvx2lF1ZwX_zb5_LBsI2VOyH-tVVrEmiyz7RDQ/viewform?embedded=true" title="WORKVIA application form" loading="lazy">Loading…</iframe></div>
+</section>
+
+<footer class="dark"><div class="w"><h2>Baat karni hai?</h2><p><a href="tel:+919589646342">+91 95896 46342</a><a href="mailto:help.workvia@gmail.com">help.workvia@gmail.com</a></p><br><p>© <span id="y">2026</span> WORKVIA Consultancy. Guarantee par shartein lagu.</p></div></footer>
+<a class="wa" href="https://wa.me/919589646342?text=Hello%20WORKVIA%2C%20mujhe%20job%20ke%20baare%20mein%20jaankari%20chahiye">WhatsApp</a>
+
+<script>
+// Sirf asli reviews, candidate ki permission ke saath: {naam:"", baat:""}
+const reviews=[];
+if(reviews.length){
+  document.getElementById('reviews').hidden=false;
+  reviews.forEach(r=>{const d=document.createElement('div');d.className='card';
+    const p=document.createElement('p'),b=document.createElement('b');p.textContent=r.baat;b.textContent=r.naam;d.append(p,b);document.getElementById('list').append(d)});
+}
+document.getElementById('y').textContent=new Date().getFullYear();
+if('IntersectionObserver' in window){
+  const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('off');o.unobserve(e.target)}}));
+  document.querySelectorAll('.rv').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('off');o.observe(el)}});
+}
+
+const bar=document.getElementById('bar'),nv=document.querySelector('nav');
+function onScroll(){const h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')';nv.classList.toggle('s',scrollY>20)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
+</script>
+</body>
+</html>
